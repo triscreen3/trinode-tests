@@ -10,6 +10,6 @@ createApp({
   <h1>Vue + Vite</h1>
   <p>Click the counter to check that JavaScript loaded with this page.</p>
   <button type="button" aria-live="polite" @click="count++">Clicks · {{ count }}</button>
-  <footer><span>Branch · vue-vite</span><span>Revision 01</span></footer>
+  <footer><span>Branch · vue-vite</span><span>Revision 02</span></footer>
 </main>`,
 }).mount("#root");
