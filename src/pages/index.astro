@@ -1,0 +1,29 @@
+---
+import "../style.css";
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Astro · Trinode</title>
+  </head>
+<body>
+<main>
+  <header><b>Trinode</b><code>Test site 04 / 07</code></header>
+  <small>FRAMEWORK CHECK</small>
+  <h1>Astro</h1>
+  <p>Click the counter to check that JavaScript loaded with this page.</p>
+  <button type="button" aria-live="polite">Clicks · 0</button>
+  <footer><span>Branch · astro</span><span>Revision 01</span></footer>
+</main>
+<script>
+const button = document.querySelector("button");
+let count = 0;
+button?.addEventListener("click", () => {
+  count += 1;
+  button.textContent = "Clicks · " + count;
+});
+</script>
+</body>
+</html>

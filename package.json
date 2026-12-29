@@ -1,0 +1,10 @@
+{
+  "name": "trinode-astro",
+  "private": true,
+  "scripts": {
+    "build": "astro build"
+  },
+  "dependencies": {
+    "astro": "7.5.3"
+  }
+}
