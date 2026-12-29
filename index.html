@@ -3,18 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Plain HTML · Trinode</title>
-    <link rel="stylesheet" href="/style.css" />
+    <title>Svelte + Vite · Trinode</title>
   </head>
 <body>
-<main>
-  <header><b>Trinode</b><code>Test site 01 / 07</code></header>
-  <small>FRAMEWORK CHECK</small>
-  <h1>Plain HTML</h1>
-  <p>Click the counter to check that JavaScript loaded with this page.</p>
-  <button type="button" aria-live="polite">Clicks · 0</button>
-  <footer><span>Branch · main</span><span>Revision 01</span></footer>
-</main>
-<script src="/counter.js" defer></script>
+<div id="root"></div>
+<script type="module" src="/src/main.js"></script>
 </body>
 </html>
