@@ -10,7 +10,7 @@ function App() {
   <h1>React + Vite</h1>
   <p>Click the counter to check that JavaScript loaded with this page.</p>
   <button type="button" aria-live="polite" onClick={() => setCount(count + 1)}>Clicks · {count}</button>
-  <footer><span>Branch · react-vite</span><span>Revision 01</span></footer>
+  <footer><span>Branch · react-vite</span><span>Revision 02</span></footer>
 </main>
   );
 }
