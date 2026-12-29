@@ -1,0 +1,12 @@
+{
+  "name": "trinode-react-vite",
+  "private": true,
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "vite": "8.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
