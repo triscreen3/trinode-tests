@@ -1,4 +1,4 @@
-:root { --ink: #9e351b; }
+:root { --ink: #216288; }
 * { box-sizing: border-box; }
 body { margin: 0; background: #f7f5ee; color: #22251f; font: 18px/1.5 system-ui, sans-serif; }
 main { margin: 0 auto; width: min(90%, 62rem); padding: 7vh 0; }
